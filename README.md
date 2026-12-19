@@ -1,2 +1,2 @@
-# notion
+# notes
 open source notes
